@@ -34,19 +34,24 @@ body {
 }
 
 .unique-title {
-    font-size: clamp(3rem, 12vw, 7rem);
+    font-size: clamp(1.8rem, 6vw, 4rem);
     font-weight: 900;
     text-transform: uppercase;
     letter-spacing: -2px;
     background: linear-gradient(90deg, #fbbf24, #10b981, #fbbf24);
     background-size: 200% auto;
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
     animation: scan 3s linear infinite;
     position: relative;
     display: block;
-    margin-bottom: 2rem;
+    margin-bottom: 1.5rem;
     text-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    max-width: 100%;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    line-height: 1.1;
 }
 
 /* Custom Scrollbar */
@@ -104,7 +109,7 @@ body {
 }
 
 header {
-    min-height: 80vh;
+    min-height: auto;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -112,7 +117,7 @@ header {
     text-align: center;
     position: relative;
     overflow: hidden;
-    padding: 2rem 1rem;
+    padding: 4rem 1rem;
 }
 
 .hero-dashboard {
@@ -128,21 +133,26 @@ header {
 }
 
 .hero-title {
-    font-size: clamp(3rem, 10vw, 6rem);
+    font-size: clamp(1.8rem, 5vw, 3.5rem);
     line-height: 1.1;
     font-weight: 800;
     background: linear-gradient(to right, var(--neon-blue), var(--secondary), var(--neon-pink));
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
     margin-bottom: 1.5rem;
     animation: slideIn 1s ease-out, glow 3s infinite;
+    max-width: 100%;
+    word-break: break-word;
+    overflow-wrap: break-word;
 }
 
 .hero-subtitle {
-    font-size: 1.5rem;
+    font-size: clamp(0.9rem, 2vw, 1.3rem);
     color: var(--text-muted);
-    margin-bottom: 2rem;
+    margin-bottom: 1.5rem;
     max-width: 600px;
+    padding: 0 1rem;
 }
 
 .cto-badge {
@@ -409,31 +419,31 @@ body.modal-open main, body.modal-open header, body.modal-open footer {
 /* Tablet (768px and below) */
 @media (max-width: 768px) {
     .container { padding: 1rem; }
-    .unique-title { font-size: 2.8rem !important; letter-spacing: -1px; }
-    .hero-subtitle { font-size: 1rem; padding: 0 1rem; }
+    .unique-title { font-size: 2rem !important; letter-spacing: -1px; line-height: 1.1; }
+    .hero-subtitle { font-size: 0.95rem; padding: 0 1rem; }
     .cto-badge { font-size: 0.7rem; padding: 0.4rem 1rem; letter-spacing: 1px; }
-    header { min-height: 70vh; padding: 2rem 1rem; }
+    header { min-height: auto; padding: 3rem 1rem; }
     .card-grid { grid-template-columns: 1fr; gap: 1rem; }
     .card { padding: 1.5rem; }
     .gif-container { grid-template-columns: repeat(2, 1fr); gap: 0.5rem; }
     .gif-item { width: 100%; height: 180px; }
     .friday-banner { padding: 2rem 1rem; border-radius: 15px; }
     .dialog-overlay { padding: 1.5rem; width: 95vw; max-height: 95vh; }
-    .dialog-overlay h2 { font-size: 1.8rem !important; }
-    .dialog-overlay p { font-size: 1rem !important; }
+    .dialog-overlay h2 { font-size: 1.5rem !important; }
+    .dialog-overlay p { font-size: 0.9rem !important; }
     .cinematic-card { max-width: 90%; }
     #cto-photo { max-height: 35vh; }
     .btn { padding: 0.8rem 1.5rem; font-size: 0.85rem; }
-    h2 { font-size: 1.8rem !important; }
+    h2 { font-size: 1.5rem !important; }
     .section { padding: 1.5rem 0; }
 }
 
 /* Phone (480px and below) */
 @media (max-width: 480px) {
-    .unique-title { font-size: 2rem !important; margin-bottom: 1rem; }
-    .hero-subtitle { font-size: 0.9rem; }
+    .unique-title { font-size: 1.5rem !important; margin-bottom: 0.8rem; line-height: 1.15; }
+    .hero-subtitle { font-size: 0.85rem; }
     .cto-badge { font-size: 0.6rem; letter-spacing: 0.5px; }
-    header { min-height: 60vh; padding: 1.5rem 0.5rem; }
+    header { min-height: auto; padding: 2rem 0.5rem; }
     .card-grid { gap: 0.8rem; }
     .card { padding: 1.2rem; border-radius: 12px; }
     .card h3 { font-size: 1rem; }
@@ -442,19 +452,19 @@ body.modal-open main, body.modal-open header, body.modal-open footer {
     .gif-item { height: 140px; border-radius: 10px; }
     .friday-banner { padding: 1.5rem 0.8rem; border-radius: 10px; }
     .dialog-overlay { padding: 1rem; border-radius: 15px; }
-    .dialog-overlay h2 { font-size: 1.4rem !important; }
-    .dialog-overlay p { font-size: 0.85rem !important; }
+    .dialog-overlay h2 { font-size: 1.2rem !important; }
+    .dialog-overlay p { font-size: 0.8rem !important; }
     #cto-photo { max-height: 30vh; }
-    #funny-quote { font-size: 1rem !important; }
+    #funny-quote { font-size: 0.9rem !important; }
     .btn { padding: 0.7rem 1.2rem; font-size: 0.8rem; }
-    h2 { font-size: 1.5rem !important; }
+    h2 { font-size: 1.3rem !important; }
     .section { padding: 1rem 0; }
 }
 
 /* Very small phone (360px and below) */
 @media (max-width: 360px) {
-    .unique-title { font-size: 1.6rem !important; }
+    .unique-title { font-size: 1.3rem !important; }
     .gif-container { grid-template-columns: 1fr 1fr; gap: 0.3rem; }
-    .gif-item { height: 120px; }
-    .dialog-overlay h2 { font-size: 1.2rem !important; }
+    .gif-item { height: 100px; }
+    .dialog-overlay h2 { font-size: 1rem !important; }
 }
