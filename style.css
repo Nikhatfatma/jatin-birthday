@@ -356,15 +356,15 @@ body.modal-open main, body.modal-open header, body.modal-open footer {
     transform: translate(-50%, -50%) scale(0);
     background: var(--glass);
     backdrop-filter: blur(20px);
-    padding: 2rem;
+    padding: 1.5rem;
     border-radius: 30px;
     border: 2px solid var(--neon-blue);
     z-index: 2000;
     text-align: center;
     transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
     max-width: 90vw;
-    max-height: 95vh;
-    overflow: hidden;
+    max-height: 90vh;
+    overflow-y: auto;
 }
 
 .dialog-overlay.active {
@@ -374,8 +374,8 @@ body.modal-open main, body.modal-open header, body.modal-open footer {
 .cinematic-card {
     position: relative;
     width: 100%;
-    max-width: 500px;
-    margin: 0 auto 2rem;
+    max-width: 400px;
+    margin: 0 auto 1rem;
     border-radius: 20px;
     overflow: hidden;
     box-shadow: 0 0 40px rgba(16, 185, 129, 0.3);
@@ -407,7 +407,7 @@ body.modal-open main, body.modal-open header, body.modal-open footer {
 
 #cto-photo {
     width: 100%;
-    max-height: 45vh;
+    max-height: 35vh;
     object-fit: contain;
     display: block;
     filter: brightness(1) contrast(1.1);
