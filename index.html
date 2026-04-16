@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAPPY BIRTHDAY JATIN | THE CTO OF COOL</title>
+    <meta name="description" content="A unique, funny birthday tribute to Jatin, the world's most epic CTO and Happy Friday enthusiast!">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="blob1" class="floating"></div>
+    <div id="blob2" class="floating"></div>
+
+    <header>
+        <div class="cto-badge">SYSTEM STATUS: LEGEND DEPLOYED // PARTY MODE ACTIVE</div>
+        <h1 class="unique-title" data-text="HAPPY BIRTHDAY Jatin Kumar Kakrey">HAPPY BIRTHDAY<br>Jatin Kumar Kakrey</h1>
+        <p class="hero-subtitle">Celebrating the most epic CTO who proves that great leadership comes with a great sense of humor.</p>
+        <button class="btn btn-primary" onclick="initiateParty()">INITIATE BIRTHDAY VIBES</button>
+    </header>
+
+    <main class="container">
+        <section id="cto-stats" class="section">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 3rem;">CTO PERFORMANCE METRICS</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>99.9% Uptime</h3>
+                    <p>Frequency of saying "HAPPY FRIDAY GUYS" on a Friday morning meetings.</p>
+                </div>
+                <div class="card">
+                    <h3>Code Quality</h3>
+                    <p>Jatin's logic: If (day == Friday) party() else party() anyway();</p>
+                </div>
+                <div class="card">
+                    <h3>Management Style</h3>
+                    <p>Successfully promotes "Birthday Cake" to a Tier-1 production dependency.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="cto-gallery" class="section">
+            <div class="friday-banner" style="background: linear-gradient(45deg, var(--surface), var(--primary));">
+                <h2 style="font-size: 3rem; margin-bottom: 1rem;">CELEBRATING THE LEGEND</h2>
+                <p>A glimpse into the life of our favorite CTO. (And yes, he still thinks it's Friday!)</p>
+                <div class="gif-container" id="gif-gallery">
+                    <div class="gif-item"><img src="jatin_meeting.png" alt="Jatin Meeting"></div>
+                    <div class="gif-item"><img src="jatin_gadgets.jpg" alt="Jatin Gadgets"></div>
+                    <div class="gif-item"><img src="jatin_deadlines.png" alt="Jatin Deadlines"></div>
+                    <div class="gif-item"><img src="jatin_fire.png" alt="Jatin Fixes Everything"></div>
+                </div>
+                <p style="margin-top: 2rem; font-weight: 600; font-size: 1.5rem; color: var(--neon-blue);">"HAPPY FRIDAY GUYS!" - Jatin</p>
+            </div>
+        </section>
+
+        <section id="birthday-wish" class="section">
+            <div class="card" style="text-align: center; max-width: 800px; margin: 0 auto;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 2rem;">A SPECIAL MESSAGE</h2>
+                <p style="font-size: 1.2rem; line-height: 1.8; color: var(--text-muted);">
+                    Dear Jatin, being a CTO is hard, but being awesome is apparently easy for you. 
+                    May your servers never crash, and your Fridays always be happy (and long). 
+                    Stay funny, stay epic, and keep deploying happiness! 🎂🚀
+                </p>
+                <div style="margin-top: 3rem;">
+                    <button class="btn btn-primary" onclick="showSurprise()">CLICK FOR CTO SURPRISE</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="dialog-overlay" id="surprise-dialog">
+        <h2 style="font-size: 3rem; margin-bottom: 1rem;">HAPPY BIRTHDAY JATIN!</h2>
+        <p style="font-size: 1.2rem; margin-bottom: 2rem;">May God shower His choicest blessings upon you, Jatin. May you be blessed with abundant happiness, good health, and success beyond your dreams. Stay the amazing soul you are! 🙏✨</p>
+        <div class="cinematic-card">
+            <img id="cto-photo" src="jatin_original.jpg" alt="The Legend Jatin">
+        </div>
+        <div id="funny-quote" style="font-style: italic; color: var(--neon-blue); font-size: 1.5rem;">"Wait, is it Friday yet?"</div>
+        <button class="btn btn-primary" style="margin-top: 2rem;" onclick="closeSurprise()">CLOSE (BUT FRIDAY CONTINUES)</button>
+    </div>
+
+    <footer>
+        <p style="text-align: center; padding: 3rem; color: var(--text-muted);">Debugged and delivered for Jatin 😎</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
